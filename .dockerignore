@@ -1,0 +1,11 @@
+.git
+node_modules
+dist
+dist-ssr
+coverage
+.env
+.env.*
+.npmrc
+*.local
+.auto-claude
+.claude_settings.json
